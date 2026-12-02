@@ -17,7 +17,6 @@ KenKen is a math logic puzzle: fill an N×N grid with the numbers 1 to N so that
 2. Each number appears exactly once in every row and every column.
 3. Cells are grouped into cages, each with a target and an operation (+, −, ×, ÷). The numbers in a cage must combine with that operation to make the target.
 4. Numbers may repeat inside a cage, as long as they do not repeat in a row or column.
-5. In Timed mode, each solved board adds 5 seconds to the clock and each mistake takes 20 seconds off, so the clock cannot be farmed by solving for ever.
 
 ## Tips for KenKen
 
