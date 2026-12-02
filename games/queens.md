@@ -16,7 +16,7 @@ Queens is a logic puzzle where you place exactly one queen in every coloured reg
 1. The board is divided into coloured regions. Place exactly one queen in each region.
 2. No two queens may share a row or a column.
 3. No two queens may touch, not even corner to corner.
-4. Tap a cell to place a queen and tap again to remove it. Every board has exactly one solution.
+4. Tap a cell once to mark it with a cross, tap again to place a queen, and a third time to clear it. Every board has exactly one solution.
 
 ## Tips for Queens
 
