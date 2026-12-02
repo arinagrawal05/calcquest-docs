@@ -15,7 +15,7 @@ Rootdown is a quick math game where a number appears and you enter its square ro
 
 1. A number appears. Enter its square root: the number that, multiplied by itself, gives it.
 2. All answers are whole numbers.
-3. In Timed mode, each right answer adds 5 seconds to the clock and each wrong answer takes 20 seconds off, so the clock cannot be farmed by answering for ever. The clock never holds more than its starting time, so a wrong answer on a short clock ends the run.
+3. In Timed mode, each right answer adds 5 seconds to the clock and each wrong answer takes 4 seconds off, so the clock cannot be farmed by answering for ever. The clock never holds more than its starting time.
 
 ## Tips for Rootdown
 
